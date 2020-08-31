@@ -200,8 +200,4 @@ Un estudiante desea encontrar alguien que esté estudiando el mismo idioma que �
 
 Un moderador desea ver si hay nuevas publicaciones que hayan sido denunciadas por usuarios. Para ello, accede primero a su cuenta ingresando nombre de usuario y contraseña. Allí hace un click en el botón “Panel de Moderador”, que lo llevará a una página donde puede ver las denuncias que se hayan efectuado. Podrá seleccionar una para revisar, ver el motivo de la denuncia, y decidir si eliminar la publicación o desestimar la denuncias.
 
- Pages 4
-Find a Page…
-Home
-Entrega1
-Entrega2
+
