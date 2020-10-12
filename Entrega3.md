@@ -2,4 +2,4 @@
 ![Flujo de estados del contenido](https://i.ibb.co/7N75X4Q/flujo-de-estados-del-contenido.png)
 (Eliminación y reactivación de aviso por parte del usuario pendiente de implementación)
 
-![Modelo de datos](https://i.ibb.co/qxCVJRn/Diagrama-Clases.png)
+![Modelo de datos](https://i.ibb.co/dLHxxYB/models.jpg)
