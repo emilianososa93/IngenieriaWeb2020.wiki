@@ -3,4 +3,4 @@
 (Eliminación y reactivación de aviso por parte del usuario pendiente de implementación)
 
 ## Modelo de Datos
-![Modelo](https://i.postimg.cc/Wz4WVhr6/models.png)
+![Modelo](https://i.ibb.co/k6v1QkS/modelo-de-datos-entrega5.png)
